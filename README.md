@@ -9,8 +9,8 @@ Interested in finance, business, economics, research, technology, AI tools, and 
 Open `index.html` in a browser.
 
 ## Images
-- `assets/profile.jpg` — professional portrait
-- `assets/portrait-bw.jpg` — secondary portrait
+- `assets/profile.jpg` — primary profile photograph
+- `assets/portrait-bw.jpg` — secondary profile photograph
 
 ## Deployment
 Enable GitHub Pages from the repository's **Settings → Pages**, selecting the `main` branch and `/(root)`.
